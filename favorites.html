@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Favorite Stories</title>
+</head>
+<body>
+    <h1>Your Favorite Stories</h1>
+    <ul>
+        {% for story in stories %}
+        <li>{{ story.child_name }} and {{ story.friend_name }} - {{ story.story_theme }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

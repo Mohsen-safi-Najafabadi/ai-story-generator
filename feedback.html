@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback</title>
+</head>
+<body>
+    <h1>Submit Feedback</h1>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        <div>{{ form.rating.label }} {{ form.rating() }}</div>
+        <div>{{ form.comments.label }} {{ form.comments() }}</div>
+        <div>{{ form.submit() }}</div>
+    </form>
+</body>
+</html>
